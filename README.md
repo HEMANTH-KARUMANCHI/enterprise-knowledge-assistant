@@ -10,10 +10,11 @@ context to **Google Gemini** to generate grounded answers.
 
 > **Goal:** Demonstrate an end-to-end, production-oriented RAG workflow
 > using Python, LangChain, Gemini, Pinecone, and Streamlit.
+> Live Demo: https://khemanth-enterprise-rag.streamlit.app/
 
 ------------------------------------------------------------------------
 
-## 🚀 Demo
+## 🚀 Demo 
 
 ### Application
 
