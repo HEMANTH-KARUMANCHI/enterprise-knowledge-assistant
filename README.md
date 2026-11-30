@@ -14,7 +14,7 @@ context to **Google Gemini** to generate grounded answers.
 
 ------------------------------------------------------------------------
 
-## 🚀 Demo 
+## Demo 
 
 ### Application
 
@@ -47,7 +47,7 @@ Then replace this section with:
 
 ------------------------------------------------------------------------
 
-## 🧠 How the RAG Pipeline Works
+## How the RAG Pipeline Works
 
 ``` text
                     DOCUMENT INGESTION
@@ -100,7 +100,7 @@ is instructed to answer only from that context.
 
 ------------------------------------------------------------------------
 
-## ✨ Features
+## Features
 
 ### 📄 Document Ingestion
 
@@ -126,7 +126,7 @@ is instructed to answer only from that context.
 -   Explicitly handle insufficient context
 -   Prevent the model from inventing unsupported information
 
-### 📚 Source Transparency
+### Source Transparency
 
 For retrieved chunks, the application displays:
 
@@ -135,7 +135,7 @@ For retrieved chunks, the application displays:
 -   Semantic relevance score
 -   Retrieved chunk content
 
-### 🛡️ Reliability
+### Reliability
 
 The application includes validation and error handling for:
 
@@ -151,7 +151,7 @@ The application includes validation and error handling for:
 
 ------------------------------------------------------------------------
 
-## 🛠️ Tech Stack
+## Tech Stack
 
   Technology      Purpose
   --------------- ----------------------------------
@@ -235,7 +235,7 @@ Enterprise_RAG_Assistant/
 
 ------------------------------------------------------------------------
 
-## ⚙️ Installation
+## Installation
 
 ### 1. Clone the repository
 
@@ -269,7 +269,7 @@ pip install -r requirements.txt
 
 ------------------------------------------------------------------------
 
-## 🔐 Environment Variables
+## Environment Variables
 
 Create a `.env` file in the project root:
 
@@ -288,7 +288,7 @@ documented without exposing secrets.
 
 ------------------------------------------------------------------------
 
-## 🌲 Pinecone Configuration
+## Pinecone Configuration
 
 The application creates the configured Pinecone index automatically when
 required.
@@ -307,7 +307,7 @@ consistent.
 
 ------------------------------------------------------------------------
 
-## ▶️ Run the Application
+##  Run the Application
 
 Start Streamlit with:
 
@@ -330,7 +330,7 @@ The application will open in your browser.
 
 ------------------------------------------------------------------------
 
-## 🧪 Example Questions
+## Example Questions
 
 Using the included company policy sample:
 
@@ -369,7 +369,7 @@ instead of confidently inventing an answer.
 
 ------------------------------------------------------------------------
 
-## 🔬 RAG Design Decisions
+## RAG Design Decisions
 
 ### Why chunk documents?
 
@@ -416,7 +416,7 @@ the LLM to answer without document context.
 
 ------------------------------------------------------------------------
 
-## 🛡️ Hallucination Control
+## Hallucination Control
 
 The generation prompt instructs Gemini to:
 
@@ -431,7 +431,7 @@ matches are not automatically passed to the generation model.
 
 ------------------------------------------------------------------------
 
-## 🔁 Duplicate Indexing
+## Duplicate Indexing
 
 Document chunks receive deterministic IDs generated from the source
 filename and chunk content.
@@ -441,7 +441,7 @@ a new random ID for every chunk.
 
 ------------------------------------------------------------------------
 
-## 📊 Current Scope
+## Current Scope
 
 This project intentionally focuses on the core RAG workflow rather than
 adding unnecessary infrastructure.
@@ -477,7 +477,7 @@ portfolio/demo scope.
 
 ------------------------------------------------------------------------
 
-## 🔮 Possible Future Improvements
+## Possible Future Improvements
 
 Potential extensions include:
 
@@ -495,7 +495,7 @@ Potential extensions include:
 
 ------------------------------------------------------------------------
 
-## 🎯 Resume Project Description
+## Resume Project Description
 
 **Enterprise Knowledge Assistant --- RAG Application**
 
@@ -514,7 +514,7 @@ Python · LangChain · Gemini · Pinecone · Streamlit · RAG
 
 ------------------------------------------------------------------------
 
-## 💬 Interview Talking Points
+## Interview Talking Points
 
 This project demonstrates practical understanding of:
 
@@ -547,7 +547,7 @@ A simple explanation of the core pipeline:
 
 ------------------------------------------------------------------------
 
-## 📌 Project Highlights
+## Project Highlights
 
 ``` text
 End-to-end RAG pipeline
@@ -568,7 +568,7 @@ documents → semantic retrieval → grounded AI response**.
 
 ------------------------------------------------------------------------
 
-## 📜 License
+## License
 
 This project is intended for educational, portfolio, and demonstration
 purposes.
